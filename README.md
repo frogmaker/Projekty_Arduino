@@ -34,3 +34,9 @@ Skopiuj [szablon projektu](szablon_projektu/README.md) do nowego folderu w `proj
 Wybierz projekt z tabeli i zacznij od jego README. Są w nim informacje o płytce, napięciu zasilania, połączeniach i sposobie uruchomienia.
 
 Nowy system wykresów jest uniwersalnym odbiornikiem **danych liczbowych UART**, nie tylko EKG. W [instrukcji urządzenia nadawczego](projekty/system_sygnalu/URZADZENIE_NADAWCZE.md) opisano, jak wysyłać do Pico ten sam strumień, który wcześniej trafiał do Serial Monitora, oraz kiedy potrzebny jest adapter lub dopasowanie napięć. Po kliknięciu „zbieraj dane” powstaje nowy zapis kolejnych **5 sekund**; wynik jest wyświetlany w przeglądarce przez lokalny serwer Pico 2 W.
+
+---
+
+Przygotowanie warsztatów było możliwe dzięki środkom z Funduszu Granowego Stowarzyszenia Absolwentów Programu klasa finansowanego przez Fundację BNP Paribas
+
+![Program Klasa i Fundacja BNP Paribas](assets/sponsor/logo.png)
